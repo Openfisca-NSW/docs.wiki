@@ -12,6 +12,14 @@ By using the template, you will have CircleCI set up for your repo. It will do c
 
 We suggest you write your code in your own dev branch. Once you are happy with your code, or would like some feedback, create a PR (pull request) against the **Next** branch. Once the code has been reviewed, it will be merged into Next.
 
+## Code Quality ##
+
+You should write multiple tests for each Formula you encode. It's best to ask Policy writers for help with the test cases, to make sure you have interpreted the rules correctly. 
+
+The MakeFile provided runs Flake8 checks on your code automatically, and CircleCI tests wont pass unless they complete correctly. This helps weed out typos and ensures your code meets the PEP8 style guide.
+
+Please make sure you run the tests regularly to avoid having huge problems to resolve.
+
 ## Semantic Versioning ##
 
 We use a 3 part version number: X.Y.Z
